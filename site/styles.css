@@ -97,10 +97,26 @@ body {
   background-repeat: no-repeat;
 }
 
-img {
+img,
+video {
   max-width: 100%;
   height: auto;
   display: block;
+}
+
+/* Video swaps to a static screenshot when the visitor prefers reduced motion. */
+.media-still {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .media-motion {
+    display: none;
+  }
+
+  .media-still {
+    display: block;
+  }
 }
 
 a {

@@ -10,7 +10,7 @@
     -->
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'"
+      content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; media-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'"
     />
     <meta name="referrer" content="no-referrer" />
     <title>PepCalc: a free peptide calculator and tracker</title>
@@ -95,7 +95,9 @@
             <a class="button button--primary" href="app/">Open PepCalc</a>
             <a class="button button--quiet" href="#install">Install on your phone</a>
           </div>
-          <p class="hero__note small">Works with U-100 and U-40 syringes, in mg, mcg, or IU.</p>
+          <p class="hero__note small">
+            Works with U-100 and U-40 syringes and nasal sprays, in mg, mcg, or IU.
+          </p>
           <div class="stage">
             <picture class="phone">
               <img
@@ -105,14 +107,30 @@
                 alt="PepCalc's Stack tab: BPC-157 and GHK-Cu cards with remaining supply, vial age, and quick draw actions"
               />
             </picture>
-            <picture class="phone">
-              <img
-                src="assets/screens/draw.webp"
+            <div class="phone">
+              <video
+                class="media-motion"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
                 width="540"
                 height="1200"
-                alt="PepCalc's draw result: 37.5 units, which is 0.375 mL for a 0.25 mg dose on a U-100 syringe, drawn on a picture of the barrel"
-              />
-            </picture>
+                poster="assets/screens/dose.webp"
+                aria-label="PepCalc draw calculator in action: changing semaglutide doses updates the U-100 syringe barrel live and warns when a draw exceeds the syringe"
+              >
+                <source src="assets/videos/pepcalc-calculator.mp4" type="video/mp4" />
+              </video>
+              <picture class="media-still">
+                <img
+                  src="assets/screens/draw.webp"
+                  width="540"
+                  height="1200"
+                  alt="PepCalc's draw result: 37.5 units, which is 0.375 mL for a 0.25 mg dose on a U-100 syringe, drawn on a picture of the barrel"
+                />
+              </picture>
+            </div>
             <picture class="phone">
               <img
                 src="assets/screens/levels.webp"
@@ -171,7 +189,7 @@
             <article class="tile tile--4">
               <div>
                 <h3>Draw calculator</h3>
-                <p>Enter a dose. Read your syringe. Get a warning if a draw won't fit.</p>
+                <p>Enter a dose or drag the syringe. Get a warning if a draw won't fit.</p>
               </div>
               <picture class="tile__shot">
                 <img
@@ -209,15 +227,31 @@
                 <h3>Stack</h3>
                 <p>Your mixed vials, every draw, and what's left.</p>
               </div>
-              <picture class="tile__shot">
-                <img
-                  src="assets/screens/vials.webp"
+              <div class="tile__shot">
+                <video
+                  class="media-motion"
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                  preload="metadata"
                   width="540"
                   height="1200"
-                  loading="lazy"
-                  alt="Semaglutide vials on PepCalc: an active vial with remaining balance and a compact archived vial below"
-                />
-              </picture>
+                  poster="assets/screens/vials.webp"
+                  aria-label="Navigating PepCalc from Today due cards to the Stack tab and opening Semaglutide vials with remaining balance and estimated levels"
+                >
+                  <source src="assets/videos/pepcalc-stack.mp4" type="video/mp4" />
+                </video>
+                <picture class="media-still">
+                  <img
+                    src="assets/screens/vials.webp"
+                    width="540"
+                    height="1200"
+                    loading="lazy"
+                    alt="Semaglutide vials on PepCalc: an active vial with remaining balance and a compact archived vial below"
+                  />
+                </picture>
+              </div>
             </article>
             <article class="tile tile--4">
               <div>
@@ -338,9 +372,9 @@
             <h2>Peptides in the catalog</h2>
             <p class="muted">
               BPC-157, GHK-Cu, Retatrutide, TB-500, Tesamorelin, Tirzepatide, Semaglutide,
-              Cagrilintide, Eloralintide, KPV, MOTS-c, AHK-Cu, Semax, Selank, Sermorelin,
-              Ipamorelin, NAD+, and the GLOW, KLOW, Wolverine, and CagriSema blends, plus any custom
-              peptide or blend you add yourself.
+              Cagrilintide, Eloralintide, KPV, MOTS-c, AHK-Cu, Semax, N-Acetyl Semax Amidate,
+              Selank, Sermorelin, Ipamorelin, NAD+, SS-31, and the GLOW, KLOW, Wolverine, and
+              CagriSema blends, plus any custom peptide or blend you add yourself.
             </p>
           </div>
           <p class="small muted">

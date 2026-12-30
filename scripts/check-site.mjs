@@ -98,10 +98,13 @@ for (const page of pages) {
   for (const m of html.matchAll(/<img\b[^>]*>/g)) {
     if (!/\salt="/.test(m[0])) fail(page, `image without alt: ${m[0].slice(0, 60)}`)
   }
+  for (const m of html.matchAll(/<video\b[^>]*>/g)) {
+    if (!/\saria-label="/.test(m[0])) fail(page, `video without aria-label: ${m[0].slice(0, 60)}`)
+  }
 
   const ids = new Set([...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]))
   const urls = [
-    ...[...html.matchAll(/\s(?:href|src|srcset)="([^"]+)"/g)].map((m) => m[1]),
+    ...[...html.matchAll(/\s(?:href|src|srcset|poster)="([^"]+)"/g)].map((m) => m[1]),
     meta('property', 'og:image'),
   ].filter(Boolean)
   for (const raw of urls) {
