@@ -100,8 +100,12 @@
           </p>
           <div class="stage">
             <picture class="phone">
+              <source
+                srcset="assets/screens/shelf-dark.webp"
+                media="(prefers-color-scheme: dark)"
+              />
               <img
-                src="assets/screens/shelf.webp"
+                src="assets/screens/shelf-light.webp"
                 width="540"
                 height="1200"
                 alt="PepCalc's Stack tab: BPC-157 and GHK-Cu cards with remaining supply, vial age, and quick draw actions"
@@ -109,7 +113,7 @@
             </picture>
             <div class="phone">
               <video
-                class="media-motion"
+                class="media-motion media-motion--light"
                 autoplay
                 muted
                 loop
@@ -117,14 +121,32 @@
                 preload="metadata"
                 width="540"
                 height="1200"
-                poster="assets/screens/dose.webp"
+                poster="assets/screens/dose-light.webp"
                 aria-label="PepCalc draw calculator in action: changing semaglutide doses updates the U-100 syringe barrel live and warns when a draw exceeds the syringe"
               >
-                <source src="assets/videos/pepcalc-calculator.mp4" type="video/mp4" />
+                <source src="assets/videos/pepcalc-calculator-light.mp4" type="video/mp4" />
+              </video>
+              <video
+                class="media-motion media-motion--dark"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                width="540"
+                height="1200"
+                poster="assets/screens/dose-dark.webp"
+                aria-label="PepCalc draw calculator in dark mode: changing semaglutide doses updates the U-100 syringe barrel live and warns when a draw exceeds the syringe"
+              >
+                <source src="assets/videos/pepcalc-calculator-dark.mp4" type="video/mp4" />
               </video>
               <picture class="media-still">
+                <source
+                  srcset="assets/screens/draw-dark.webp"
+                  media="(prefers-color-scheme: dark)"
+                />
                 <img
-                  src="assets/screens/draw.webp"
+                  src="assets/screens/draw-light.webp"
                   width="540"
                   height="1200"
                   alt="PepCalc's draw result: 37.5 units, which is 0.375 mL for a 0.25 mg dose on a U-100 syringe, drawn on a picture of the barrel"
@@ -132,8 +154,12 @@
               </picture>
             </div>
             <picture class="phone">
+              <source
+                srcset="assets/screens/levels-dark.webp"
+                media="(prefers-color-scheme: dark)"
+              />
               <img
-                src="assets/screens/levels.webp"
+                src="assets/screens/levels-light.webp"
                 width="540"
                 height="1200"
                 alt="PepCalc's Today screen: Semaglutide countdown ring, due badge, estimated level and percent of peak over its level curve"
@@ -192,8 +218,12 @@
                 <p>Enter a dose or drag the syringe. Get a warning if a draw won't fit.</p>
               </div>
               <picture class="tile__shot">
+                <source
+                  srcset="assets/screens/dose-dark.webp"
+                  media="(prefers-color-scheme: dark)"
+                />
                 <img
-                  src="assets/screens/dose.webp"
+                  src="assets/screens/dose-light.webp"
                   width="540"
                   height="1200"
                   loading="lazy"
@@ -213,8 +243,12 @@
                 <p>A countdown to every next dose. As many peptides as you like.</p>
               </div>
               <picture class="tile__shot">
+                <source
+                  srcset="assets/screens/protocols-dark.webp"
+                  media="(prefers-color-scheme: dark)"
+                />
                 <img
-                  src="assets/screens/protocols.webp"
+                  src="assets/screens/protocols-light.webp"
                   width="540"
                   height="1200"
                   loading="lazy"
@@ -229,7 +263,7 @@
               </div>
               <div class="tile__shot">
                 <video
-                  class="media-motion"
+                  class="media-motion media-motion--light"
                   autoplay
                   muted
                   loop
@@ -237,14 +271,32 @@
                   preload="metadata"
                   width="540"
                   height="1200"
-                  poster="assets/screens/vials.webp"
+                  poster="assets/screens/vials-light.webp"
                   aria-label="Navigating PepCalc from Today due cards to the Stack tab and opening Semaglutide vials with remaining balance and estimated levels"
                 >
-                  <source src="assets/videos/pepcalc-stack.mp4" type="video/mp4" />
+                  <source src="assets/videos/pepcalc-stack-light.mp4" type="video/mp4" />
+                </video>
+                <video
+                  class="media-motion media-motion--dark"
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                  preload="metadata"
+                  width="540"
+                  height="1200"
+                  poster="assets/screens/vials-dark.webp"
+                  aria-label="Navigating PepCalc in dark mode from Today due cards to the Stack tab and opening Semaglutide vials with remaining balance and estimated levels"
+                >
+                  <source src="assets/videos/pepcalc-stack-dark.mp4" type="video/mp4" />
                 </video>
                 <picture class="media-still">
+                  <source
+                    srcset="assets/screens/vials-dark.webp"
+                    media="(prefers-color-scheme: dark)"
+                  />
                   <img
-                    src="assets/screens/vials.webp"
+                    src="assets/screens/vials-light.webp"
                     width="540"
                     height="1200"
                     loading="lazy"
@@ -262,8 +314,12 @@
                 </p>
               </div>
               <picture class="tile__shot">
+                <source
+                  srcset="assets/screens/levels-chart-dark.webp"
+                  media="(prefers-color-scheme: dark)"
+                />
                 <img
-                  src="assets/screens/levels-chart.webp"
+                  src="assets/screens/levels-chart-light.webp"
                   width="540"
                   height="1200"
                   loading="lazy"
@@ -277,12 +333,16 @@
                 <p>Weight, BMI, blood sugar, vitals, side effects, and progress photos.</p>
               </div>
               <picture class="tile__shot">
+                <source
+                  srcset="assets/screens/journal-dark.webp"
+                  media="(prefers-color-scheme: dark)"
+                />
                 <img
-                  src="assets/screens/journal-dark.webp"
+                  src="assets/screens/journal-light.webp"
                   width="540"
                   height="1200"
                   loading="lazy"
-                  alt="PepCalc's Progress tab in dark mode: weight trend chart with dose callouts"
+                  alt="PepCalc's Progress tab: weight trend chart with dose callouts"
                 />
               </picture>
             </article>

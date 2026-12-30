@@ -104,9 +104,20 @@ video {
   display: block;
 }
 
-/* Video swaps to a static screenshot when the visitor prefers reduced motion. */
+/* Video swaps by colour scheme and falls back to a static screenshot for reduced motion. */
+.media-motion--dark,
 .media-still {
   display: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  .media-motion--light {
+    display: none;
+  }
+
+  .media-motion--dark {
+    display: block;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
